@@ -1,0 +1,7 @@
+name = "strings"
+description = "String utilities for NEXA: join, repeat, search, replace, trim, pad, ASCII case conversion, word wrap"
+git = "https://github.com/NEXA-New-Language/nexa-strings"
+
+[[versions]]
+version = "0.1.0"
+rev = "6d88fed7763922562e1daab9c714f069ab9cce04"
