@@ -1,0 +1,7 @@
+name = "random"
+description = "Deterministic seeded pseudo-random numbers for NEXA: LCG, ranges, shuffle, choice."
+git = "https://github.com/NEXA-New-Language/nexa-random"
+
+[[versions]]
+version = "0.1.0"
+rev = "8c24819c7e4888e5be5d120c80c47a534340ef3c"

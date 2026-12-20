@@ -59,3 +59,11 @@ lockfile pins the exact commit, so what you reviewed is what builds.
 
 - `math` — small math helpers ([nexa-math](https://github.com/NEXA-New-Language/nexa-math))
 - `strings` — string helpers ([nexa-strings](https://github.com/NEXA-New-Language/nexa-strings))
+- `arrays` — array utilities ([nexa-arrays](https://github.com/NEXA-New-Language/nexa-arrays))
+- `random` — deterministic seeded pseudo-random numbers ([nexa-random](https://github.com/NEXA-New-Language/nexa-random))
+- `easing` — animation easing functions ([nexa-easing](https://github.com/NEXA-New-Language/nexa-easing))
+- `vec` — 2D/3D vector math ([nexa-vec](https://github.com/NEXA-New-Language/nexa-vec))
+- `color` — RGB/HSL/HSV color conversion ([nexa-color](https://github.com/NEXA-New-Language/nexa-color))
+- `date` — proleptic Gregorian calendar math ([nexa-date](https://github.com/NEXA-New-Language/nexa-date))
+- `noise` — deterministic value noise and fbm ([nexa-noise](https://github.com/NEXA-New-Language/nexa-noise))
+- `collections` — stack, queue, and set ([nexa-collections](https://github.com/NEXA-New-Language/nexa-collections))

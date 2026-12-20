@@ -1,0 +1,7 @@
+name = "arrays"
+description = "Array utilities for NEXA: sort, reverse, contains/index/count, unique, copy, slice, first/last, equality."
+git = "https://github.com/NEXA-New-Language/nexa-arrays"
+
+[[versions]]
+version = "0.1.0"
+rev = "f1f3f9cfc8dbc958930eb62ad7ddbca62f180225"

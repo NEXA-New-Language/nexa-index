@@ -1,0 +1,7 @@
+name = "vec"
+description = "2D and 3D vector math for NEXA: add/sub/scale/dot/cross/length/normalize/distance/lerp."
+git = "https://github.com/NEXA-New-Language/nexa-vec"
+
+[[versions]]
+version = "0.1.0"
+rev = "77ef9215013d1e905c609c122fc80221e416089d"
