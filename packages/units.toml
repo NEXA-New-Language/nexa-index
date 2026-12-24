@@ -1,0 +1,7 @@
+name = "units"
+description = "Unit conversions for NEXA: temperature, length, weight, data size (1024-based), time, speed, volume. All Float."
+git = "https://github.com/NEXA-New-Language/nexa-units"
+
+[[versions]]
+version = "0.1.0"
+rev = "093fccd0c5f6442542ef81bd732b55245bec7e43"

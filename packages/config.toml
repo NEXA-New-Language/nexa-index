@@ -1,0 +1,7 @@
+name = "config"
+description = "key=value config text for NEXA: get/set/remove with sections, typed getters with fallbacks, keys/sections listing. Pure text functions; pair with save_text/load_text."
+git = "https://github.com/NEXA-New-Language/nexa-config"
+
+[[versions]]
+version = "0.1.0"
+rev = "adf0475f118a20f7ff0262346dbe84c0f1d8b4cb"

@@ -1,0 +1,7 @@
+name = "geometry"
+description = "2D geometry for NEXA: points, rectangles, circles, distance, containment, and overlap tests."
+git = "https://github.com/NEXA-New-Language/nexa-geometry"
+
+[[versions]]
+version = "0.1.0"
+rev = "8cb817519adc99139d28497d8bfcf0a214ab04d9"

@@ -1,0 +1,7 @@
+name = "format"
+description = "Display formatting for NEXA: fixed decimals, thousands separators, money, byte sizes, durations, percents, zero padding."
+git = "https://github.com/NEXA-New-Language/nexa-format"
+
+[[versions]]
+version = "0.1.0"
+rev = "46f6358cd4692458b48610bb95381ce2ecbc8921"
