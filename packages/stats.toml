@@ -1,7 +1,8 @@
 name = "stats"
 description = "Descriptive statistics for NEXA: mean/median/mode, variance/stddev, percentiles/quartiles, correlation and simple linear regression."
-git = "https://github.com/NEXA-New-Language/nexa-stats"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/stats"
 
 [[versions]]
 version = "0.1.0"
-rev = "5b869c7ee4c3f18ca6900ad6b8d4c39d04eae4ba"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"

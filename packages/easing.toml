@@ -1,7 +1,8 @@
 name = "easing"
 description = "Animation easing functions for NEXA: linear, quad, cubic, sine, back, bounce."
-git = "https://github.com/NEXA-New-Language/nexa-easing"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/easing"
 
 [[versions]]
 version = "0.1.0"
-rev = "7bd05240cbfbea0ce5baa8d0d614bae5de290254"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"

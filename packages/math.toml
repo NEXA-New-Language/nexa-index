@@ -1,7 +1,8 @@
 name = "math"
 description = "Small math helpers for NEXA: abs/min/max/clamp, gcd/lcm, powers, factorial, primality, array aggregates, Float sqrt"
-git = "https://github.com/NEXA-New-Language/nexa-math"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/math"
 
 [[versions]]
 version = "0.1.0"
-rev = "839666bc4573d9e4e228be00f06d582f4962bc06"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"

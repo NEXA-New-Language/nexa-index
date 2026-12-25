@@ -1,7 +1,8 @@
 name = "validate"
 description = "Form-input validation for NEXA: email, URL, numbers, length, character classes, password strength, hex color, IPv4."
-git = "https://github.com/NEXA-New-Language/nexa-validate"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/validate"
 
 [[versions]]
 version = "0.1.0"
-rev = "0a7dd7ecbb4eb587138f9dbf60dfd7741db03786"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"

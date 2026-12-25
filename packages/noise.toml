@@ -1,7 +1,8 @@
 name = "noise"
 description = "Deterministic value noise for NEXA: 1D/2D value noise and fbm, seeded."
-git = "https://github.com/NEXA-New-Language/nexa-noise"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/noise"
 
 [[versions]]
 version = "0.1.0"
-rev = "a96146725c9dac6f6d1f469a8bf82a31e10b60b0"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"

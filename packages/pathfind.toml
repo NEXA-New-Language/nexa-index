@@ -1,7 +1,8 @@
 name = "pathfind"
 description = "Grid pathfinding for NEXA: BFS shortest path over ASCII maps with walls, start, and goal."
-git = "https://github.com/NEXA-New-Language/nexa-pathfind"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/pathfind"
 
 [[versions]]
 version = "0.1.0"
-rev = "bca9ffb648a208b615d7b03be622429f5461e50c"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"

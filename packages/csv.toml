@@ -1,7 +1,8 @@
 name = "csv"
 description = "CSV parse and stringify for NEXA: quoted fields, embedded commas/newlines, CRLF, round-trip safe."
-git = "https://github.com/NEXA-New-Language/nexa-csv"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/csv"
 
 [[versions]]
 version = "0.1.0"
-rev = "960f227ed94df37a2108dae57dd5e6204d2c61b6"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"

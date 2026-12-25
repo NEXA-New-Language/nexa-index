@@ -1,7 +1,8 @@
 name = "color"
 description = "RGB/HSL/HSV color conversion for NEXA: convert, blend, grayscale, lighten/darken, invert."
-git = "https://github.com/NEXA-New-Language/nexa-color"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/color"
 
 [[versions]]
 version = "0.1.0"
-rev = "4058603c653aee39566504ca86dd5b18a02b7017"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"

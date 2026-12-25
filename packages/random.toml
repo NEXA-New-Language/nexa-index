@@ -1,7 +1,8 @@
 name = "random"
 description = "Deterministic seeded pseudo-random numbers for NEXA: LCG, ranges, shuffle, choice."
-git = "https://github.com/NEXA-New-Language/nexa-random"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/random"
 
 [[versions]]
 version = "0.1.0"
-rev = "8c24819c7e4888e5be5d120c80c47a534340ef3c"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"

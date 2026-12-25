@@ -1,7 +1,8 @@
 name = "date"
 description = "Proleptic Gregorian calendar math for NEXA: leap years, day counts, weekdays, date arithmetic."
-git = "https://github.com/NEXA-New-Language/nexa-date"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/date"
 
 [[versions]]
 version = "0.1.0"
-rev = "4380ed0fbf860603634e2b1562b85ff91f5387f7"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"

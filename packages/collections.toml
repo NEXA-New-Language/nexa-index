@@ -1,7 +1,8 @@
 name = "collections"
 description = "Stack, queue, and set for NEXA (Int and String), built on plain arrays."
-git = "https://github.com/NEXA-New-Language/nexa-collections"
+git = "https://github.com/NEXA-New-Language/nexa-packages"
+subdir = "packages/collections"
 
 [[versions]]
 version = "0.1.0"
-rev = "9d1ce5fecfe35807ddbe83df5c44d47632bbc7f3"
+rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"
