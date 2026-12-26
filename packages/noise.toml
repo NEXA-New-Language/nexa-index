@@ -6,3 +6,7 @@ subdir = "packages/noise"
 [[versions]]
 version = "0.1.0"
 rev = "5bb9faf8335afbf77a4b3ecd200814a0c126ac4e"
+
+[[versions]]
+version = "0.2.0"
+rev = "b8ac03a0ff1767f99292548396fb7956d63a1045"
